@@ -271,3 +271,19 @@ The cron runner is a long-lived Node process and does **not** belong on Vercel's
 ---
 
 <sub>Built by <a href="https://linkedin.com/in/sharjeel-ur-rehman-dev">Sharjeel Ur Rehman</a> · <a href="https://github.com/maksof-sharjeel">GitHub</a></sub>
+
+
+
+
+Live Project – RISEx:
+https://risex-dev-ten.vercel.app/
+
+Demo Credentials:
+
+User Portal
+Email: sharjeelpc1999@gmail.com
+Password: sharjeelpc1999@
+
+Admin Portal
+Email: admin123@gmail.com
+Password: admin123@
